@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portfólio | Roosivan Dornelas</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Apenas HTML e CSS puros: carregamos uma fonte via @import no CSS para manter a regra do projeto. -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Link de pular para conteúdo, ajuda na acessibilidade -->
+  <a class="skip-link" href="#inicio">Ir para o conteúdo</a>
+
+  <!-- Cabeçalho fixo com menu visível em toda a página (one-page com âncoras internas) -->
+  <header class="site-header">
+    <nav class="container nav">
+      <!-- Identidade -->
+      <a class="brand" href="#inicio" aria-label="Voltar ao início">RD</a>
+      <!-- Menu com pelo menos 4 links internos (evita usar o botão Voltar do navegador) -->
+      <ul class="menu" role="menubar">
+        <li role="none"><a role="menuitem" href="#sobre">Sobre</a></li>
+        <li role="none"><a role="menuitem" href="#formacao">Formação</a></li>
+        <li role="none"><a role="menuitem" href="#idiomas">Idiomas</a></li>
+        <li role="none"><a role="menuitem" href="#projetos">Projetos</a></li>
+        <li role="none"><a role="menuitem" href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="inicio" class="main">
+    <!-- Herói / Introdução -->
+    <section class="hero container" aria-labelledby="titulo-home">
+      <div class="hero-text">
+        <h1 id="titulo-home">Roosivan Dornelas</h1>
+        <p class="subtitle">
+          Analista de Dados • Formação em Análise e Desenvolvimento de Sistemas •
+          Cursando Ciências de Dados
+        </p>
+        <div class="hero-cta">
+          <a class="btn" href="#projetos">Ver Projetos</a>
+          <a class="btn btn-outline" href="#contato">Falar comigo</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <!-- Cartão rápido com informações-chave -->
+        <ul class="quick-list">
+          <li><strong>Cidade:</strong> Fortaleza - CE</li>
+          <li><strong>Interesses:</strong> Dados, Web, Automação</li>
+          <li><strong>Hobbies:</strong> Gosto de praticar esportes</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Sobre -->
+    <section id="sobre" class="section container" aria-labelledby="titulo-sobre">
+      <h2 id="titulo-sobre">Sobre mim</h2>
+      <p>
+        Olá! Sou <strong>Roosivan Dornelas</strong>, graduado em
+        <strong>Análise e Desenvolvimento de Sistemas</strong> e atualmente
+        cursando <strong>Ciências de Dados</strong>. Atuo como <em>Analista de
+        Dados</em>, criando dashboards, relatórios e soluções que ajudam a
+        transformar dados em decisões. No tempo livre, gosto de praticar
+        esportes, manter uma rotina ativa e aprender novas tecnologias.
+      </p>
+      <p>
+        Tenho interesse em <strong>visualização de dados</strong>,
+        <strong>modelagem</strong> e <strong>engenharia de dados</strong>.
+        Busco oportunidades para colaborar em projetos que gerem impacto real.
+      </p>
+    </section>
+
+    <!-- Formação -->
+    <section id="formacao" class="section container" aria-labelledby="titulo-formacao">
+      <h2 id="titulo-formacao">Formação educacional</h2>
+      <ul class="timeline">
+        <li>
+          <h3>Análise e Desenvolvimento de Sistemas</h3>
+          <p class="muted">Graduação concluída</p>
+        </li>
+        <li>
+          <h3>Ciências de Dados</h3>
+          <p class="muted">Curso em andamento</p>
+        </li>
+      </ul>
+      <div class="cards">
+        <article class="card">
+          <h3>Competências</h3>
+          <ul class="tag-list">
+            <li>Python</li>
+            <li>SQL</li>
+            <li>ETL</li>
+            <li>Dashboards</li>
+            <li>HTML</li>
+            <li>CSS</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Ferramentas</h3>
+          <ul class="tag-list">
+            <li>Excel</li>
+            <li>Power BI</li>
+            <li>Git/GitHub</li>
+            <li>Jupyter</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Idiomas -->
+    <section id="idiomas" class="section container" aria-labelledby="titulo-idiomas">
+      <h2 id="titulo-idiomas">Idiomas</h2>
+      <ul class="lang-list">
+        <li>
+          <span>Português</span>
+          <span class="level">Nativo</span>
+        </li>
+        <li>
+          <span>Inglês</span>
+          <span class="level">Intermediário</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Projetos (exemplos simples) -->
+    <section id="projetos" class="section container" aria-labelledby="titulo-projetos">
+      <h2 id="titulo-projetos">Projetos</h2>
+      <div class="grid">
+        <!-- Os cards abaixo são placeholders de exemplo -->
+        <article class="proj">
+          <h3>Dashboard de Vendas</h3>
+          <p>KPIs, gráficos e segmentações interativas.</p>
+          <a class="link" href="#contato">Solicitar demonstração</a>
+        </article>
+        <article class="proj">
+          <h3>ETL de Dados</h3>
+          <p>Pipeline para limpeza e integração de dados.</p>
+          <a class="link" href="#contato">Falar sobre</a>
+        </article>
+        <article class="proj">
+          <h3>Site Pessoal</h3>
+          <p>Página única com navegação por âncoras.</p>
+          <a class="link" href="#contato">Ver detalhes</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contato: somente a parte visual do formulário -->
+    <section id="contato" class="section container" aria-labelledby="titulo-contato">
+      <h2 id="titulo-contato">Contato</h2>
+      <!-- Formulário sem backend (apenas visual). Campos solicitados com valores de exemplo. -->
+      <form class="form" aria-describedby="aviso-form">
+        <div class="field">
+          <label for="nome">Nome</label>
+          <input id="nome" name="nome" type="text" value="ROOSIVAN DORNELAS" required />
+        </div>
+        <div class="field">
+          <label for="email">E-mail</label>
+          <input id="email" name="email" type="email" value="roosivand@gmail.com" required />
+        </div>
+        <div class="field">
+          <label for="mensagem">Mensagem</label>
+          <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua mensagem aqui..."></textarea>
+        </div>
+        <!-- Botão apenas visual: sem ação real de envio -->
+        <button type="button" class="btn">Enviar</button>
+        <p id="aviso-form" class="muted small">
+          * Formulário ilustrativo (apenas visual). Para tornar funcional, adicione um backend ou serviço de formulários.
+        </p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p><strong>Roosivan Dornelas</strong> — Portfólio Pessoal</p>
+      <p class="muted">© <span id="ano"></span> Todos os direitos reservados.</p>
+      <a class="to-top" href="#inicio" aria-label="Voltar ao topo">↑ Topo</a>
+    </div>
+  </footer>
+
+  <!-- Script mínimo embutido apenas para atualizar o ano (não interfere nos requisitos de CSS/HTML puros) -->
+  <script>
+    // Comentário explicativo: atualiza o ano no rodapé automaticamente.
+    document.getElementById('ano').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
